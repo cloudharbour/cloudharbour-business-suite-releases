@@ -9,7 +9,7 @@ Službene Windows i Android instalacije CloudHarbour Business Suite. Sučelje je
 - **Windows x64:** `CloudHarbour-Setup-<verzija>-x64.exe`
 - **Android:** `CloudHarbour-Android-<verzija>.apk`
 
-Verziju 0.3.3 prvi put instaliraj ručno preko postojeće aplikacije, bez brisanja korisničkih podataka. Sljedeće stabilne nadogradnje provjeravaju se pri pokretanju ili kroz **Postavke → Nadogradnje aplikacije**. Preuzimanje i instalaciju potvrđuje korisnik. Na Androidu po potrebi dopusti instalacije iz CloudHarbour aplikacije.
+Ako postojeća aplikacija nema opciju nadogradnje, instaliraj najnovije izdanje ručno preko postojeće aplikacije, bez brisanja korisničkih podataka. Sljedeće stabilne nadogradnje provjeravaju se pri pokretanju ili kroz **Postavke → Nadogradnje aplikacije**. Preuzimanje i instalaciju potvrđuje korisnik. Na Androidu po potrebi dopusti instalacije iz CloudHarbour aplikacije.
 
 Za prijavu koristi svoj aktivni račun na sf.cloudharbour.co. Vlastiti WooCommerce webshop povezuje se zasebno. Za postojeće poslovne funkcije potreban je CloudHarbour Connector 0.3.2 na ServisFlow serveru.
 
