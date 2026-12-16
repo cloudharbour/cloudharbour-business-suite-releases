@@ -4,6 +4,16 @@ Službene Windows i Android instalacije CloudHarbour Business Suite. Sučelje je
 
 ## Preuzimanje
 
+Najnovije izdanje **0.3.5 je samo za Windows**:
+
+- [Windows 0.3.5 — preuzmi instalaciju](https://github.com/cloudharbour/cloudharbour-business-suite-releases/releases/download/v0.3.5/CloudHarbour-Setup-0.3.5-x64.exe)
+- [CloudHarbour Connector 0.3.3 — preuzmi ZIP](https://github.com/cloudharbour/cloudharbour-business-suite-releases/releases/download/v0.3.5/cloudharbour-connector-0.3.3.zip)
+
+Nova opcija **Odspoji webshop** nalazi se u Trgovine i Postavke → Povezani webshopovi. Za nju je potrebno nadograditi Connector na sf.cloudharbour.co na 0.3.3. Odspajanje uklanja samo vezu za tvrtku, a podaci ostaju u webshopu. Installer stvara desktop ikonicu.
+
+Android APK nije uključen u 0.3.5; prethodno Android izdanje ostaje [0.3.4](https://github.com/cloudharbour/cloudharbour-business-suite-releases/releases/tag/v0.3.4). Android updater za Windows-only izdanje prikazuje da nema paketa za taj uređaj. Android instalacijski ispravci i obavijesti zatvorenoj aplikaciji još nisu objavljeni.
+
+
 [Otvori najnovije izdanje](https://github.com/cloudharbour/cloudharbour-business-suite-releases/releases/latest) i odaberi:
 
 - **Windows x64:** `CloudHarbour-Setup-<verzija>-x64.exe`
